@@ -1,7 +1,7 @@
 {
-  "version": "1.0.7",
-  "notes": "1. 拼接提示词回退到 1.0.5 原版（锁定机位与景别的那句），不做任何改动\n2. 其它不变：永久卡显示\"永久授权\"、历史卡片排版对齐、景别质检自动重做",
   "min": "1.0.0",
-  "sha256": "5955fbca21c03e04f93667e5ba8e54e5649bfd58cd2840682b42c2c374ee7510",
-  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.7/update.zip"
+  "sha256": "fd3fc8c4ba111b8221f3807a57348a2e24196943b3a89b5b53a514e46ac03396",
+  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.8/update.zip",
+  "notes": "1. 卡密激活时上报本机内网 IP 和时区：客户挂代理，发卡中心也能看到他的内网地址\n2. 代理出口自动识别（WARP / 时区与 IP 国家对不上）\n3. 其余同 1.0.7：拼接提示词保持 1.0.5 原句、永久卡显示、卡片排版",
+  "version": "1.0.8"
 }
