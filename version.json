@@ -1,7 +1,7 @@
 {
   "version": "1.0.2",
-  "sha256": "85af3ea8abd9c683cf855d2649fd7f8dcc694a938d871f3de774e85c1bec4a99",
   "notes": "1. 更新下载提速：直连慢时自动切换到代理/VPN 线路，下载时显示实时速度。\n2. 有任务在跑时不允许更新（更新需要重启本机后台），避免打断任务。\n3. 顶栏常驻显示当前版本号。\n4. 修复运行一段时间后不再检查新版本的问题（改为每 10 分钟检查）。",
+  "sha256": "bdbbd07bc1422990bc9022865a1632e822640dea0ac03d2a512b9319e5281568",
   "min": "1.0.0",
   "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.2/update.zip"
 }
