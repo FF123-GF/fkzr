@@ -1,7 +1,7 @@
 {
+  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.12/update.zip",
+  "notes": "1.0.12 修复服务崩溃：多任务同时做景别质检时，多个线程共用同一个 OpenCV 人脸检测器，会把内存踩坏，整个后台服务直接退出（表现就是客户端提交时报 Failed to fetch，进行中的任务全断）。现在检测调用改为串行，出过错的检测器自动重建，不会再因为质检把服务搞崩。",
   "min": "1.0.0",
-  "version": "1.0.11",
-  "notes": "1.0.11 历史排序修正：原来「最新在前 / 最早在前」按提交时间排，批量提交时几条任务只差几秒，切来切去看着像没反应。现在改成按完成时间排，并新增「最近完成 / 最早完成」两项；同时修掉「最早在前」写反的问题。",
-  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.11/update.zip",
-  "sha256": "a5b211240eb9df15e207e46376375d601e1b50cfecb57bd09fcb43260a710bd4"
+  "sha256": "66b709895e8abe2ba11fbe678f346ddaf8b1bb756fc11226f67067c8e4f0ea98",
+  "version": "1.0.12"
 }
