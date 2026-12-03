@@ -1,7 +1,7 @@
 {
-  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.12/update.zip",
-  "notes": "1.0.12 修复服务崩溃：多任务同时做景别质检时，多个线程共用同一个 OpenCV 人脸检测器，会把内存踩坏，整个后台服务直接退出（表现就是客户端提交时报 Failed to fetch，进行中的任务全断）。现在检测调用改为串行，出过错的检测器自动重建，不会再因为质检把服务搞崩。",
   "min": "1.0.0",
-  "sha256": "66b709895e8abe2ba11fbe678f346ddaf8b1bb756fc11226f67067c8e4f0ea98",
-  "version": "1.0.12"
+  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.13/update.zip",
+  "version": "1.0.13",
+  "notes": "1.0.13 更新\n· 换仙宫云账号后彻底隔离：旧账号的实例、进行中的任务不再显示也不再继续跑；切回原账号会自动恢复\n· 主界面支持拖拽调尺寸：左右两栏宽度、顶部常驻卡/任务卡区高度像 PR/剪映那样自由拖动，双击分隔条恢复默认，布局记在本机\n· 修复窗口模式（无控制台）启动失败的问题",
+  "sha256": "f7f7e242e6eb689e0323f84ca44f755fd39454fab450e5ed46ef935205b5b3b2"
 }
