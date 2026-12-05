@@ -1,7 +1,7 @@
 {
-  "sha256": "c1391886b7878d95367b4ecfa29c2f52e48ebc39ff1a1fef2a5c95d0e2235a4c",
+  "notes": "v1.0.17\n1) 修正图标四角的黑色尖角：带「峰狂造人」字样的大图标也做了透明圆角，贴在桌面/文件夹里不再露出四个黑角。\n2) 客户端 exe、服务 exe、安装程序、网页 favicon 全部换成同一套圆角图标。\n3) 大小档位不变：256/128/64 带字，48/32/24/16 用无字徽标，小尺寸依然清晰。",
+  "sha256": "1e0145f85c47b5302c57edea027e4f87ca3ae74b14569450b45d45de9d98ccec",
+  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.17/update.zip",
   "min": "1.0.0",
-  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.16/update.zip",
-  "notes": "v1.0.16\n1) 全链路启用全新品牌图标：金黑金属风 FK + 山峰 + 数字人脸，桌面/任务栏/窗口/启动动效/激活页/网页页头与标签页/安装程序全部统一。\n2) 图标按尺寸适配：16-48px 自动改用无字徽标本（更清晰，不再糊成一团），64px 以上保留「峰狂造人」字样。\n3) 页头 logo 圆角与图标外框对齐，避免切边。",
-  "version": "1.0.16"
+  "version": "1.0.17"
 }
