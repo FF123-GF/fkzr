@@ -1,7 +1,7 @@
 {
-  "notes": "内置默认提示词升级：口播更自然、有表现力（自然手势、微表情、随语气起伏），同时保留锁机位与锁构图。没改过提示词的老用户会自动换成新版，自己改过的保留。",
-  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.15/update.zip",
-  "version": "1.0.15",
+  "sha256": "c1391886b7878d95367b4ecfa29c2f52e48ebc39ff1a1fef2a5c95d0e2235a4c",
   "min": "1.0.0",
-  "sha256": "acf150b836e0b09078235136cefdc08fea8b304083b5a8880daa4d16bc28486b"
+  "zip": "https://github.com/FF123-GF/fkzr/releases/download/v1.0.16/update.zip",
+  "notes": "v1.0.16\n1) 全链路启用全新品牌图标：金黑金属风 FK + 山峰 + 数字人脸，桌面/任务栏/窗口/启动动效/激活页/网页页头与标签页/安装程序全部统一。\n2) 图标按尺寸适配：16-48px 自动改用无字徽标本（更清晰，不再糊成一团），64px 以上保留「峰狂造人」字样。\n3) 页头 logo 圆角与图标外框对齐，避免切边。",
+  "version": "1.0.16"
 }
